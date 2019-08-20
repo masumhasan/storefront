@@ -8,7 +8,7 @@
     "url": "https://github.com/woothemes/storefront.git"
   },
   "scripts": {
-    "build": "grunt",
+    "build": "node init && grunt",
     "css": "grunt css",
     "watch": "grunt watch",
     "deploy": "grunt deploy"
