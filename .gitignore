@@ -30,3 +30,4 @@ config.codekit
 
 # Composer
 /vendor
+config.bat
